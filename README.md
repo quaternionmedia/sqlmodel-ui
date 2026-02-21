@@ -7,7 +7,10 @@
 ## Quickstart
 
 ```bash
-pip install sqlmodel-ui
+gh repo clone quaternionmedia/sqlmodel-ui
+cd sqlmodel-ui
+uv sync
+uv run uvicorn examples.minimal.main:app --reload
 ```
 
 ```python
